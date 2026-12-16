@@ -10,7 +10,7 @@ class AgenticDevApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Agentic Development',
+      title: 'Agentic Dev2',
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
@@ -31,14 +31,14 @@ class _CounterPageState extends State<CounterPage> {
 
   void _increment() {
     setState(() {
-      _count++;
+      _count += 2;
     });
   }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Agentic Development')),
+      appBar: AppBar(title: const Text('Agentic Dev2')),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
